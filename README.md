@@ -1,5 +1,3 @@
-# BERT_Sentimental_analysis
-
 # Amazon Review Sentiment Analysis with BERT
 
 This project demonstrates how to perform sentiment analysis on Amazon reviews using a pre-trained multilingual BERT model from the Hugging Face Hub. The script downloads the "Amazon Reviews" dataset, predicts the sentiment (as a 1-5 star rating), and then evaluates the model's performance on a binary (positive/negative) classification task.
